@@ -1,0 +1,16 @@
+# PDBbind files must NOT be committed or redistributed (registration / academic-use terms)
+pdbbind/
+PDBbind*/
+*.tar.gz
+*.tgz
+# caches and outputs
+pinnacle_graph_cache/
+pinnacle_outputs*/
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+# original dataset CSV: add only if its licence allows redistribution
+PDBBind_real_metadata_dataset*.csv
+# the ligand-only model is created locally; GitHub rejects files > 100 MB - uncomment the next line if yours is too large
+# app/models/ligand_rf.joblib

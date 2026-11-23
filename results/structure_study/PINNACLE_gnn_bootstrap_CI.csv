@@ -1,0 +1,31 @@
+Experiment,Bootstrap,Model,Metric,CI_2.5%,CI_97.5%
+3D cohort,protein-group,Full GNN,Pearson_R,0.3378,0.5721
+3D cohort,protein-group,Full GNN,Spearman_R,0.2084,0.4837
+3D cohort,protein-group,Full GNN,RMSE,1.3763,1.5869
+3D cohort,protein-group,Full GNN,MAE,1.1083,1.3223
+3D cohort,protein-group,Full GNN,R2,0.0457,0.243
+3D cohort,protein-group,Ligand-only RF,Pearson_R,0.3633,0.5985
+3D cohort,protein-group,Ligand-only RF,Spearman_R,0.2986,0.532
+3D cohort,protein-group,Ligand-only RF,RMSE,1.397,1.6533
+3D cohort,protein-group,Ligand-only RF,MAE,1.1464,1.3767
+3D cohort,protein-group,Ligand-only RF,R2,0.0075,0.202
+3D cohort,protein-group,Protein-shuffled GNN,Pearson_R,0.3376,0.5672
+3D cohort,protein-group,Protein-shuffled GNN,Spearman_R,0.2677,0.5419
+3D cohort,protein-group,Protein-shuffled GNN,RMSE,1.3464,1.5977
+3D cohort,protein-group,Protein-shuffled GNN,MAE,1.081,1.3249
+3D cohort,protein-group,Protein-shuffled GNN,R2,0.0405,0.2832
+3D cohort,protein-group,"Full GNN, test-time protein features shuffled",Pearson_R,0.3045,0.5283
+3D cohort,protein-group,"Full GNN, test-time protein features shuffled",Spearman_R,0.195,0.4321
+3D cohort,protein-group,"Full GNN, test-time protein features shuffled",RMSE,1.4416,1.6367
+3D cohort,protein-group,"Full GNN, test-time protein features shuffled",MAE,1.1681,1.3806
+3D cohort,protein-group,"Full GNN, test-time protein features shuffled",R2,-0.069,0.1746
+3D cohort,protein-group,Ligand + AAC RF,Pearson_R,0.3418,0.576
+3D cohort,protein-group,Ligand + AAC RF,Spearman_R,0.31,0.5333
+3D cohort,protein-group,Ligand + AAC RF,RMSE,1.4452,1.6695
+3D cohort,protein-group,Ligand + AAC RF,MAE,1.1911,1.3976
+3D cohort,protein-group,Ligand + AAC RF,R2,-0.0398,0.1556
+3D cohort,protein-group,Train-mean reference,Pearson_R,,
+3D cohort,protein-group,Train-mean reference,Spearman_R,,
+3D cohort,protein-group,Train-mean reference,RMSE,1.4988,1.7595
+3D cohort,protein-group,Train-mean reference,MAE,1.1948,1.4481
+3D cohort,protein-group,Train-mean reference,R2,-0.0769,-0.0

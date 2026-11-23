@@ -1,0 +1,5 @@
+Model,Pearson_R_mean,Spearman_R_mean,RMSE_mean,MAE_mean,R2_mean,Pearson_R_sd,Spearman_R_sd,RMSE_sd,MAE_sd,R2_sd,n_seeds
+Train-mean reference,,,1.6276,1.3163,-0.0062,,,0.0,0.0,0.0,5
+Ligand-only RF,0.4636,0.4085,1.5285,1.2595,0.1125,0.0048,0.0075,0.0036,0.0045,0.0041,5
+Ligand + AAC RF,0.4535,0.4305,1.5664,1.2972,0.0679,0.0086,0.0084,0.008,0.0064,0.0095,5
+Training-permuted AAC RF,0.4492,0.3974,1.536,1.2657,0.1038,0.0101,0.0133,0.0076,0.0089,0.0089,5

@@ -1,0 +1,9 @@
+Model,Pearson_R_mean,Spearman_R_mean,RMSE_mean,MAE_mean,R2_mean,Pearson_R_sd,Spearman_R_sd,RMSE_sd,MAE_sd,R2_sd,n_seeds
+Train-mean reference,,,1.6276,1.3163,-0.0062,,,0.0,0.0,0.0,3
+Ligand-only RF,0.4636,0.4095,1.5276,1.2586,0.1136,0.003,0.0045,0.0042,0.0053,0.0049,3
+Ligand + AAC RF,0.4564,0.4338,1.563,1.2947,0.0719,0.0107,0.0088,0.008,0.0071,0.0095,3
+Training-permuted AAC RF,0.4555,0.4003,1.5334,1.2639,0.1068,0.0046,0.0157,0.0027,0.0011,0.0031,3
+Full GNN,0.4489,0.3638,1.4728,1.1848,0.176,0.016,0.0355,0.0074,0.0329,0.0083,3
+"Full GNN, test-time protein features shuffled",0.42,0.3337,1.5143,1.2335,0.1288,0.0108,0.0289,0.0279,0.0534,0.0319,3
+Protein-shuffled GNN,0.387,0.328,1.5103,1.2288,0.1332,0.0438,0.0539,0.0358,0.0366,0.0411,3
+"Protein-shuffled GNN, tested on shuffled test (secondary)",0.3912,0.3319,1.5061,1.2279,0.1379,0.0387,0.0392,0.0408,0.0538,0.0465,3

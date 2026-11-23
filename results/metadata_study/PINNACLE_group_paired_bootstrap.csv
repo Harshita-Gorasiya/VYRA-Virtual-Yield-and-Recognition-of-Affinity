@@ -1,0 +1,10 @@
+Experiment,Bootstrap,A,B,Metric,Observed_diff_A_minus_B,CI_2.5%,CI_97.5%,CI_excludes_0
+Protein-group-held-out (partition 42),protein-group,Ligand + AAC RF,Ligand-only RF,Pearson_R,0.0251,0.0003,0.0522,True
+Protein-group-held-out (partition 42),protein-group,Ligand + AAC RF,Ligand-only RF,RMSE,-0.0036,-0.0279,0.0211,False
+Protein-group-held-out (partition 42),protein-group,Ligand + AAC RF,Ligand-only RF,MAE,0.0052,-0.0153,0.0275,False
+Protein-group-held-out (partition 42),protein-group,Ligand + AAC RF,Training-permuted AAC RF,Pearson_R,0.0212,-0.0015,0.0478,False
+Protein-group-held-out (partition 42),protein-group,Ligand + AAC RF,Training-permuted AAC RF,RMSE,-0.0028,-0.0256,0.0175,False
+Protein-group-held-out (partition 42),protein-group,Ligand + AAC RF,Training-permuted AAC RF,MAE,0.005,-0.0146,0.0238,False
+Protein-group-held-out (partition 42),protein-group,Training-permuted AAC RF,Ligand-only RF,Pearson_R,0.0039,-0.0069,0.0156,False
+Protein-group-held-out (partition 42),protein-group,Training-permuted AAC RF,Ligand-only RF,RMSE,-0.0007,-0.0128,0.0105,False
+Protein-group-held-out (partition 42),protein-group,Training-permuted AAC RF,Ligand-only RF,MAE,0.0003,-0.0086,0.01,False

@@ -1,0 +1,12 @@
+type,n,MAE_Ligand,MAE_AAC,MAE_Permuted
+hydrolase,933,1.261,1.279,1.258
+transferase,603,0.966,0.987,0.979
+other,270,1.445,1.424,1.458
+transcription,234,1.233,1.191,1.218
+oxidoreductase,80,0.977,0.937,0.964
+lyase,60,1.226,1.196,1.173
+isomerase,55,1.114,1.25,1.165
+ligase,26,0.913,0.95,0.933
+transport,26,1.315,1.242,1.209
+viral,21,1.284,1.156,1.265
+membrane,16,1.05,0.918,0.98

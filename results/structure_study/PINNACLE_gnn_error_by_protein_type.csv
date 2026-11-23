@@ -1,0 +1,6 @@
+type,n,MAE_Full GNN,MAE_Ligand-only RF,MAE_Protein-shuffled GNN
+transferase,270,1.129,1.182,1.012
+chaperone,170,1.107,1.188,1.119
+hydrolase,160,1.413,1.526,1.5
+transcription,45,1.096,1.214,1.069
+ligase,34,1.318,1.313,1.26

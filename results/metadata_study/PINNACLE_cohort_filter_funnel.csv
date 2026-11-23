@@ -1,0 +1,8 @@
+Step,Rows_remaining,Rows_removed
+Raw rows,19443,0
+Official split is train/val/test,18795,648
+Numeric target value,18795,0
+Non-empty SMILES,18473,322
+Non-empty protein sequence,18473,0
+CL1 == True,13807,4666
+covalent == False,13534,273

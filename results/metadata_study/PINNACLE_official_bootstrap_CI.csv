@@ -1,0 +1,51 @@
+Experiment,Bootstrap,Model,Metric,CI_2.5%,CI_97.5%
+Official split,protein-group,Ligand-only RF,Pearson_R,0.4196,0.58
+Official split,protein-group,Ligand-only RF,Spearman_R,0.3705,0.5542
+Official split,protein-group,Ligand-only RF,RMSE,1.4446,1.6828
+Official split,protein-group,Ligand-only RF,MAE,1.166,1.3808
+Official split,protein-group,Ligand-only RF,R2,0.0618,0.2856
+Official split,protein-group,Ligand + AAC RF,Pearson_R,0.4588,0.5939
+Official split,protein-group,Ligand + AAC RF,Spearman_R,0.4133,0.576
+Official split,protein-group,Ligand + AAC RF,RMSE,1.4532,1.6475
+Official split,protein-group,Ligand + AAC RF,MAE,1.1757,1.3518
+Official split,protein-group,Ligand + AAC RF,R2,0.0929,0.2727
+Official split,protein-group,Training-permuted AAC RF,Pearson_R,0.4214,0.5717
+Official split,protein-group,Training-permuted AAC RF,Spearman_R,0.3765,0.5516
+Official split,protein-group,Training-permuted AAC RF,RMSE,1.4544,1.6731
+Official split,protein-group,Training-permuted AAC RF,MAE,1.1746,1.3707
+Official split,protein-group,Training-permuted AAC RF,R2,0.0723,0.2711
+Official split,protein-group,Protein-only RF (AAC),Pearson_R,0.0217,0.3579
+Official split,protein-group,Protein-only RF (AAC),Spearman_R,0.0187,0.3431
+Official split,protein-group,Protein-only RF (AAC),RMSE,1.6268,2.1895
+Official split,protein-group,Protein-only RF (AAC),MAE,1.316,1.7637
+Official split,protein-group,Protein-only RF (AAC),R2,-0.5738,0.0933
+Official split,protein-group,Train-mean reference,Pearson_R,,
+Official split,protein-group,Train-mean reference,Spearman_R,,
+Official split,protein-group,Train-mean reference,RMSE,1.679,1.8499
+Official split,protein-group,Train-mean reference,MAE,1.37,1.5315
+Official split,protein-group,Train-mean reference,R2,-0.1059,-0.0074
+Official split,row,Ligand-only RF,Pearson_R,0.4783,0.5253
+Official split,row,Ligand-only RF,Spearman_R,0.4384,0.4881
+Official split,row,Ligand-only RF,RMSE,1.5257,1.5896
+Official split,row,Ligand-only RF,MAE,1.2384,1.2913
+Official split,row,Ligand-only RF,R2,0.1634,0.2133
+Official split,row,Ligand + AAC RF,Pearson_R,0.5027,0.5493
+Official split,row,Ligand + AAC RF,Spearman_R,0.4689,0.5176
+Official split,row,Ligand + AAC RF,RMSE,1.5192,1.5839
+Official split,row,Ligand + AAC RF,MAE,1.2342,1.2873
+Official split,row,Ligand + AAC RF,R2,0.1729,0.216
+Official split,row,Training-permuted AAC RF,Pearson_R,0.4754,0.5219
+Official split,row,Training-permuted AAC RF,Spearman_R,0.439,0.4884
+Official split,row,Training-permuted AAC RF,RMSE,1.5282,1.5936
+Official split,row,Training-permuted AAC RF,MAE,1.2407,1.2951
+Official split,row,Training-permuted AAC RF,R2,0.1617,0.2083
+Official split,row,Protein-only RF (AAC),Pearson_R,0.1345,0.1946
+Official split,row,Protein-only RF (AAC),Spearman_R,0.143,0.2034
+Official split,row,Protein-only RF (AAC),RMSE,1.8429,1.924
+Official split,row,Protein-only RF (AAC),MAE,1.4785,1.5467
+Official split,row,Protein-only RF (AAC),R2,-0.2275,-0.1423
+Official split,row,Train-mean reference,Pearson_R,,
+Official split,row,Train-mean reference,Spearman_R,,
+Official split,row,Train-mean reference,RMSE,1.7356,1.8039
+Official split,row,Train-mean reference,MAE,1.4206,1.4799
+Official split,row,Train-mean reference,R2,-0.059,-0.0331

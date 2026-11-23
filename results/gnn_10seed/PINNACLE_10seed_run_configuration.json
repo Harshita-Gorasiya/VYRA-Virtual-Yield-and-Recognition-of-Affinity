@@ -1,0 +1,83 @@
+{
+  "purpose": "10-seed GNN robustness run on the cohort pinned by the main notebook's structure_processing_log",
+  "seed": 42,
+  "gnn_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "rf_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "fast_mode": false,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "rdkit": "2026.09.2",
+    "matplotlib": "3.10.0",
+    "torch": "2.14.1+cpu",
+    "torch_geometric": "2.8.1"
+  },
+  "csv_sha256": "7bb4e54e66c0c58ab74263edb8c2a2d677c2474cfc4ae4dec1eb31a231b10f8a",
+  "pdbbind_download_record": {
+    "date": "2026-11-21",
+    "source": "pdbbind-plus.org.cn/download - PDBbind v2020",
+    "files": [
+      "PDBbind_v2020_refined.tar.gz",
+      "PDBbind_v2020_other_PL.tar.gz",
+      "PDBbind_v2020_plain_text_index.tar.gz"
+    ]
+  },
+  "cohort": [
+    1294,
+    474,
+    732
+  ],
+  "gnn": {
+    "hidden": 128,
+    "layers": 3,
+    "dropout": 0.1,
+    "epochs_max": 60,
+    "patience": 10,
+    "batch": 32,
+    "lr": 0.001,
+    "wd": 1e-05
+  },
+  "pocket_cutoff_A": 8.0,
+  "edge_cutoff_A": 4.5,
+  "covalent_cutoff_A": 2.1,
+  "rf_params": {
+    "n_estimators": "250",
+    "max_features": "sqrt",
+    "min_samples_leaf": "2",
+    "n_jobs": "-1"
+  },
+  "stage_status_so_far": {
+    "load_inputs": "OK",
+    "structure_setup": "OK",
+    "cohort": "OK",
+    "graphs_ready": "OK",
+    "rf_reference": "OK",
+    "gnn_train": "OK",
+    "results": "OK"
+  }
+}

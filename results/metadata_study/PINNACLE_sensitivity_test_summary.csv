@@ -1,0 +1,13 @@
+Cohort,n_train/val/test,Model,n_seeds,Pearson_R_mean,Pearson_R_sd,RMSE_mean,RMSE_sd,MAE_mean,R2_mean
+Kd/Ki only (no IC50),4465/984/2200,Train-mean reference,3,,,1.9032,0.0,1.5663,-0.0628
+Kd/Ki only (no IC50),4465/984/2200,Ligand-only RF,3,0.4571,0.0048,1.7681,0.0039,1.4465,0.0827
+Kd/Ki only (no IC50),4465/984/2200,Ligand + AAC RF,3,0.4867,0.0038,1.746,0.004,1.427,0.1055
+Kd/Ki only (no IC50),4465/984/2200,Training-permuted AAC RF,3,0.4678,0.0146,1.7567,0.0074,1.4377,0.0945
+Exact '=' relation only,7143/1843/4172,Train-mean reference,3,,,1.7451,0.0,1.4268,-0.0436
+Exact '=' relation only,7143/1843/4172,Ligand-only RF,3,0.5073,0.0029,1.5303,0.003,1.2387,0.1975
+Exact '=' relation only,7143/1843/4172,Ligand + AAC RF,3,0.5163,0.0015,1.5388,0.0007,1.2473,0.1886
+Exact '=' relation only,7143/1843/4172,Training-permuted AAC RF,3,0.5025,0.003,1.5368,0.0022,1.2446,0.1907
+Refined-set complexes only,2160/521/1240,Train-mean reference,3,,,1.815,0.0,1.4996,-0.0743
+Refined-set complexes only,2160/521/1240,Ligand-only RF,3,0.4028,0.0077,1.7712,0.0087,1.4628,-0.0231
+Refined-set complexes only,2160/521/1240,Ligand + AAC RF,3,0.4092,0.0144,1.7712,0.0093,1.4628,-0.0231
+Refined-set complexes only,2160/521/1240,Training-permuted AAC RF,3,0.4021,0.0131,1.7665,0.0095,1.4599,-0.0176

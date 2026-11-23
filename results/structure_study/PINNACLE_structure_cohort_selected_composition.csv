@@ -1,0 +1,4 @@
+split,core,general,refined,total
+test,18,478,236,732
+train,10,850,434,1294
+val,14,354,106,474

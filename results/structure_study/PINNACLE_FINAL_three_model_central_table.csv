@@ -1,0 +1,7 @@
+Model,Input,Pearson_R,Pearson_R_CI_95%,RMSE,RMSE_CI_95%,Spearman_R,MAE,R2,Ranking_Spearman_per_protein,Ranking_groups
+Full GNN,Protein pocket + ligand graph,0.4359,"[0.338, 0.572]",1.4797,"[1.376, 1.587]",0.3258,1.2046,0.1682,0.3048,21
+Ligand-only RF,Ligand only,0.4661,"[0.363, 0.599]",1.5247,"[1.397, 1.653]",0.4147,1.2575,0.1169,0.2527,21
+Protein-shuffled GNN,Shuffled protein features + ligand graph,0.4366,"[0.338, 0.567]",1.4726,"[1.346, 1.598]",0.3894,1.1909,0.1762,0.259,21
+"Full GNN, test-time protein features shuffled","Full GNN, protein features shuffled at test time",0.4077,"[0.304, 0.528]",1.5371,"[1.442, 1.637]",0.3005,1.266,0.1025,0.2486,21
+Ligand + AAC RF,Ligand + protein AAC,0.4459,"[0.342, 0.576]",1.5691,"[1.445, 1.669]",0.4252,1.3011,0.0647,0.2314,21
+Train-mean reference,None (constant),,"[nan, nan]",1.6276,"[1.499, 1.760]",,1.3163,-0.0062,,0

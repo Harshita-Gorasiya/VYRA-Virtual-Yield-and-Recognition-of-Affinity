@@ -1,0 +1,10 @@
+Comparison,Metric,Mean_diff,SD_diff,Seeds,Seeds_where_A_better
+Full GNN minus Ligand-only RF,Pearson_R,-0.0147,0.0164,3,1
+Full GNN minus Ligand-only RF,RMSE,-0.0548,0.0115,3,3
+Full GNN minus Ligand-only RF,MAE,-0.0738,0.0292,3,3
+Full GNN minus Protein-shuffled GNN,Pearson_R,0.0618,0.0579,3,2
+Full GNN minus Protein-shuffled GNN,RMSE,-0.0375,0.04,3,2
+Full GNN minus Protein-shuffled GNN,MAE,-0.044,0.0668,3,2
+Protein-shuffled GNN minus Ligand-only RF,Pearson_R,-0.0766,0.0421,3,0
+Protein-shuffled GNN minus Ligand-only RF,RMSE,-0.0173,0.0352,3,2
+Protein-shuffled GNN minus Ligand-only RF,MAE,-0.0298,0.0383,3,2

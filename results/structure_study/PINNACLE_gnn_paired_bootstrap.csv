@@ -1,0 +1,13 @@
+Experiment,Bootstrap,A,B,Metric,Observed_diff_A_minus_B,CI_2.5%,CI_97.5%,CI_excludes_0
+3D cohort,protein-group,Full GNN,Ligand-only RF,Pearson_R,-0.0303,-0.1351,0.0565,False
+3D cohort,protein-group,Full GNN,Ligand-only RF,RMSE,-0.045,-0.0898,0.0177,False
+3D cohort,protein-group,Full GNN,Ligand-only RF,MAE,-0.0529,-0.098,0.0126,False
+3D cohort,protein-group,Full GNN,Protein-shuffled GNN,Pearson_R,-0.0007,-0.0615,0.0449,False
+3D cohort,protein-group,Full GNN,Protein-shuffled GNN,RMSE,0.0071,-0.0503,0.0673,False
+3D cohort,protein-group,Full GNN,Protein-shuffled GNN,MAE,0.0136,-0.047,0.0681,False
+3D cohort,protein-group,Protein-shuffled GNN,Ligand-only RF,Pearson_R,-0.0296,-0.1209,0.0532,False
+3D cohort,protein-group,Protein-shuffled GNN,Ligand-only RF,RMSE,-0.0521,-0.1301,0.0368,False
+3D cohort,protein-group,Protein-shuffled GNN,Ligand-only RF,MAE,-0.0665,-0.1434,0.0299,False
+3D cohort,protein-group,Full GNN,"Full GNN, test-time protein features shuffled",Pearson_R,0.0282,0.0028,0.0635,True
+3D cohort,protein-group,Full GNN,"Full GNN, test-time protein features shuffled",RMSE,-0.0574,-0.1017,-0.0241,True
+3D cohort,protein-group,Full GNN,"Full GNN, test-time protein features shuffled",MAE,-0.0614,-0.1024,-0.0281,True

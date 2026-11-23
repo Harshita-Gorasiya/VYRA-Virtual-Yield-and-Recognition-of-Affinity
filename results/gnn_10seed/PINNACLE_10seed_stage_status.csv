@@ -1,0 +1,9 @@
+Stage,Status,Note
+load_inputs,OK,
+structure_setup,OK,
+cohort,OK,
+graphs_ready,OK,
+rf_reference,OK,
+gnn_train,OK,
+results,OK,
+export,OK,

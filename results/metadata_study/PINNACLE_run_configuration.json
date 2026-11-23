@@ -1,0 +1,225 @@
+{
+  "seed": 42,
+  "official_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "group_model_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "group_partition_seeds": [
+    42,
+    142,
+    242,
+    342,
+    442
+  ],
+  "fast_mode": false,
+  "n_boot": 1000,
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "rdkit": "2026.09.2",
+    "matplotlib": "3.10.0",
+    "torch": "2.14.1+cu130",
+    "torch_geometric": "2.8.1"
+  },
+  "data_file": "PDBBind_real_metadata_dataset.csv",
+  "data_sha256": "7bb4e54e66c0c58ab74263edb8c2a2d677c2474cfc4ae4dec1eb31a231b10f8a",
+  "cohort_filter": "official split in train/val/test; numeric value; non-empty SMILES and sequence; CL1=True; covalent=False; valid RDKit SMILES",
+  "cohort_funnel": [
+    {
+      "Step": "Raw rows",
+      "Rows_remaining": 19443,
+      "Rows_removed": 0
+    },
+    {
+      "Step": "Official split is train/val/test",
+      "Rows_remaining": 18795,
+      "Rows_removed": 648
+    },
+    {
+      "Step": "Numeric target value",
+      "Rows_remaining": 18795,
+      "Rows_removed": 0
+    },
+    {
+      "Step": "Non-empty SMILES",
+      "Rows_remaining": 18473,
+      "Rows_removed": 322
+    },
+    {
+      "Step": "Non-empty protein sequence",
+      "Rows_remaining": 18473,
+      "Rows_removed": 0
+    },
+    {
+      "Step": "CL1 == True",
+      "Rows_remaining": 13807,
+      "Rows_removed": 4666
+    },
+    {
+      "Step": "covalent == False",
+      "Rows_remaining": 13534,
+      "Rows_removed": 273
+    }
+  ],
+  "target_column": "value (mixture of Kd/Ki/IC50-derived values; see measurement-type table)",
+  "fingerprint": {
+    "type": "Morgan bit vector",
+    "radius": 2,
+    "bits": 2048,
+    "chirality": false
+  },
+  "protein_features": "20 standard amino-acid composition fractions; ':'-separated chains concatenated",
+  "random_forest_parameters": {
+    "n_estimators": "250",
+    "max_features": "sqrt",
+    "min_samples_leaf": "2",
+    "n_jobs": "-1"
+  },
+  "tuning_grid": [
+    {
+      "max_features": "sqrt",
+      "min_samples_leaf": "1"
+    },
+    {
+      "max_features": "sqrt",
+      "min_samples_leaf": "2"
+    },
+    {
+      "max_features": "sqrt",
+      "min_samples_leaf": "5"
+    },
+    {
+      "max_features": "0.05",
+      "min_samples_leaf": "2"
+    }
+  ],
+  "tuning_ran": true,
+  "protein_grouping_method": "MMseqs2 50% min identity / 80% coverage (cov-mode 0)",
+  "mmseqs2_version": "15-6f452+ds-2",
+  "mmseqs2_settings": {
+    "min_sequence_identity": 0.5,
+    "coverage": 0.8,
+    "coverage_mode": 0
+  },
+  "ranking_metric": "mean Spearman within exact-sequence groups with >= 5 test ligands",
+  "stage_status_so_far": {
+    "load_data": "OK",
+    "validate_schema": "OK",
+    "cohort": "OK",
+    "features": "OK",
+    "splits": "OK",
+    "protein_groups": "OK",
+    "audits": "OK",
+    "direct_chain_identity": "OK",
+    "official_experiments": "OK",
+    "official_stats": "OK",
+    "official_error_analysis": "OK",
+    "tuning": "OK",
+    "sensitivity": "OK",
+    "group_split": "OK",
+    "group_experiments": "OK",
+    "group_stats": "OK",
+    "structure_setup": "OK",
+    "structure_manifest": "OK",
+    "label_crosscheck": "OK",
+    "gnn_cohort": "OK",
+    "structure_preprocess": "OK",
+    "gnn_rf": "OK",
+    "gnn_train": "OK",
+    "gnn_stats": "OK"
+  },
+  "note": "Sections 1-17: metadata/sequence-based. 3D structure sections ran: True. If protein_grouping_method starts with 'exact', it is NOT 50% identity clustering.",
+  "structure_dir": "/content/pdbbind",
+  "pdbbind_download_record": {
+    "date": "2026-11-21",
+    "source": "pdbbind-plus.org.cn/download - PDBbind v2020 (free download for registered users)",
+    "files": [
+      {
+        "name": "PDBbind_v2020_refined.tar.gz",
+        "size_MB": 690.9
+      },
+      {
+        "name": "PDBbind_v2020_other_PL.tar.gz",
+        "size_MB": 1882.9
+      },
+      {
+        "name": "PDBbind_v2020_plain_text_index.tar.gz",
+        "size_MB": 3.2
+      }
+    ]
+  },
+  "pocket_definition": "protein residues with any heavy atom within 8.0 A of any ligand heavy atom",
+  "graph": {
+    "node_features": [
+      "C",
+      "N",
+      "O",
+      "S",
+      "P",
+      "F",
+      "Cl",
+      "Br",
+      "I",
+      "metal",
+      "other_element",
+      "is_ligand",
+      "is_backbone",
+      "ligand_aromatic",
+      "ligand_in_ring",
+      "ligand_formal_charge"
+    ],
+    "edge_cutoff_A": 4.5,
+    "covalent_cutoff_A": 2.1,
+    "edge_features": "8 Gaussian distance bins + 5 edge types",
+    "edge_types": [
+      "ligand-ligand bonded",
+      "ligand-ligand non-bonded",
+      "protein-protein covalent(approx)",
+      "protein-protein non-covalent",
+      "protein-ligand"
+    ]
+  },
+  "structure_cohort": {
+    "cap": 2500,
+    "selection": "whole protein groups sampled with seed 42 until the cap",
+    "n_train_val_test": [
+      1294,
+      474,
+      732
+    ]
+  },
+  "gnn": {
+    "architecture": "PyTorch Geometric GINEConv x3, hidden 128, residual+BatchNorm, ligand-mean + all-node-mean pooling, MLP head",
+    "epochs_max": 60,
+    "early_stopping_patience": 10,
+    "batch": 32,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "dropout": 0.1,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "ran": true,
+    "shuffle_definition": "protein-atom features replaced by features sampled from a different complex (derangement); ligand, geometry, edges and label kept; retrained; evaluated on correctly paired test"
+  }
+}

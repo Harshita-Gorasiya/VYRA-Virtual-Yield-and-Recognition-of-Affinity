@@ -1,0 +1,7 @@
+Model,Seed,Best_epoch
+Full GNN,42,6
+Protein-shuffled GNN,42,11
+Full GNN,43,18
+Protein-shuffled GNN,43,3
+Full GNN,44,8
+Protein-shuffled GNN,44,4

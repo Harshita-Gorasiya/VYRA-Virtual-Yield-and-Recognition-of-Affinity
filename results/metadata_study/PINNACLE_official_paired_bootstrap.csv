@@ -1,0 +1,19 @@
+Experiment,Bootstrap,A,B,Metric,Observed_diff_A_minus_B,CI_2.5%,CI_97.5%,CI_excludes_0
+Official split,protein-group,Ligand + AAC RF,Ligand-only RF,Pearson_R,0.0239,-0.0044,0.0545,False
+Official split,protein-group,Ligand + AAC RF,Ligand-only RF,RMSE,-0.0063,-0.0384,0.0237,False
+Official split,protein-group,Ligand + AAC RF,Ligand-only RF,MAE,-0.003,-0.033,0.023,False
+Official split,protein-group,Ligand + AAC RF,Training-permuted AAC RF,Pearson_R,0.0271,0.0016,0.0519,True
+Official split,protein-group,Ligand + AAC RF,Training-permuted AAC RF,RMSE,-0.0092,-0.0306,0.0122,False
+Official split,protein-group,Ligand + AAC RF,Training-permuted AAC RF,MAE,-0.0067,-0.0264,0.0117,False
+Official split,protein-group,Training-permuted AAC RF,Ligand-only RF,Pearson_R,-0.0031,-0.0158,0.0107,False
+Official split,protein-group,Training-permuted AAC RF,Ligand-only RF,RMSE,0.0029,-0.0119,0.0183,False
+Official split,protein-group,Training-permuted AAC RF,Ligand-only RF,MAE,0.0037,-0.0094,0.0165,False
+Official split,row,Ligand + AAC RF,Ligand-only RF,Pearson_R,0.0239,0.0149,0.0336,True
+Official split,row,Ligand + AAC RF,Ligand-only RF,RMSE,-0.0063,-0.0141,0.0016,False
+Official split,row,Ligand + AAC RF,Ligand-only RF,MAE,-0.003,-0.0103,0.0043,False
+Official split,row,Ligand + AAC RF,Training-permuted AAC RF,Pearson_R,0.0271,0.0181,0.0372,True
+Official split,row,Ligand + AAC RF,Training-permuted AAC RF,RMSE,-0.0092,-0.0164,-0.0025,True
+Official split,row,Ligand + AAC RF,Training-permuted AAC RF,MAE,-0.0067,-0.0136,-0.0004,True
+Official split,row,Training-permuted AAC RF,Ligand-only RF,Pearson_R,-0.0031,-0.0088,0.0026,False
+Official split,row,Training-permuted AAC RF,Ligand-only RF,RMSE,0.0029,-0.0018,0.0077,False
+Official split,row,Training-permuted AAC RF,Ligand-only RF,MAE,0.0037,-0.0008,0.0084,False

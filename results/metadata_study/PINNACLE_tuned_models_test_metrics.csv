@@ -1,0 +1,4 @@
+n,Pearson_R,Spearman_R,RMSE,MAE,R2,Experiment,Model,Seed,Split
+4250,0.4981,0.4597,1.556,1.2585,0.191,Official split (validation-tuned),Ligand-only RF,42,test
+4250,0.5109,0.4795,1.552,1.259,0.1951,Official split (validation-tuned),Ligand + AAC RF,42,test
+4250,0.4944,0.459,1.5575,1.263,0.1894,Official split (validation-tuned),Training-permuted AAC RF,42,test

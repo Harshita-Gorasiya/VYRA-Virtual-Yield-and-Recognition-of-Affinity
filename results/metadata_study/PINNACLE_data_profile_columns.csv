@@ -1,0 +1,17 @@
+column,dtype,missing,unique
+Unnamed: 0,object,0,19443
+header,object,0,780
+smiles,object,322,15476
+category,object,0,3
+seq,object,0,12718
+resolution,float64,303,307
+date,object,0,1561
+type,object,0,13
+new_split,object,648,3
+CL1,bool,0,2
+CL2,bool,0,2
+CL3,bool,0,2
+remove_for_balancing_val,bool,0,2
+kd/ki,object,0,6938
+value,float64,0,968
+covalent,bool,0,2

@@ -1,0 +1,3 @@
+Model,mean,std
+Ligand + AAC RF,0.3011,0.0026
+Training-permuted AAC RF,0.1871,0.0009

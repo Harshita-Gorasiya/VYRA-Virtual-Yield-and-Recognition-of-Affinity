@@ -1,0 +1,3 @@
+Comparison,Rows,Exact_sequence_in_train_%,Same_protein_group_in_train_%,Exact_SMILES_in_train_%,Exact_(SMILES+sequence)_in_train_%
+validation vs train,1891,2.06,57.54,0.0,0.0
+test vs train,4250,14.09,63.98,0.0,0.0

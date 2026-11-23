@@ -1,0 +1,10 @@
+Comparison,Metric,Mean_diff,SD_diff,Seeds,Seeds_where_A_better
+Ligand + AAC RF minus Ligand-only RF,Pearson_R,-0.0186,0.0303,5,1
+Ligand + AAC RF minus Ligand-only RF,RMSE,0.0505,0.0489,5,1
+Ligand + AAC RF minus Ligand-only RF,MAE,0.0453,0.0319,5,0
+Ligand + AAC RF minus Training-permuted AAC RF,Pearson_R,-0.0119,0.0245,5,1
+Ligand + AAC RF minus Training-permuted AAC RF,RMSE,0.0312,0.0368,5,1
+Ligand + AAC RF minus Training-permuted AAC RF,MAE,0.0279,0.022,5,0
+Training-permuted AAC RF minus Ligand-only RF,Pearson_R,-0.0067,0.0072,5,1
+Training-permuted AAC RF minus Ligand-only RF,RMSE,0.0193,0.0143,5,1
+Training-permuted AAC RF minus Ligand-only RF,MAE,0.0174,0.0113,5,0

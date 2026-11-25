@@ -1,0 +1,6 @@
+Model,Input,Pearson_R,Pearson_R_CI_group,RMSE,RMSE_CI_group,Spearman_R,MAE,R2,Ranking_Spearman_per_protein,Ranking_groups
+Ligand-only RF,Ligand only,0.5022,"[0.420, 0.580]",1.5577,"[1.445, 1.683]",0.4629,1.2642,0.1892,0.2976,111
+Ligand + AAC RF,Ligand + protein AAC,0.5261,"[0.459, 0.594]",1.5514,"[1.453, 1.648]",0.4936,1.2613,0.1958,0.3128,111
+Training-permuted AAC RF,Ligand + AAC permuted in training,0.4991,"[0.421, 0.572]",1.5606,"[1.454, 1.673]",0.464,1.2679,0.1862,0.3042,111
+Protein-only RF (AAC),Protein AAC only,0.1651,"[0.022, 0.358]",1.8816,"[1.627, 2.189]",0.1736,1.5114,-0.183,,0
+Train-mean reference,None (constant),,"[nan, nan]",1.768,"[1.679, 1.850]",,1.4499,-0.0444,,0

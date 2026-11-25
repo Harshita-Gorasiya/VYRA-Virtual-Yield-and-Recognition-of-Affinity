@@ -1,0 +1,5 @@
+Split,Chain used,Complexes,Identity>=50%_%,Identity>=70%_%,Identity>=90%_%,Identical(100%)_%,No_hit_>=30%_%
+validation,any chain,1891,57.64,46.8,38.23,13.8,22.21
+validation,longest chain,1891,57.38,46.32,36.91,12.74,22.47
+test,any chain,4250,63.91,58.35,57.08,30.45,14.87
+test,longest chain,4250,63.65,58.12,56.87,29.44,14.99

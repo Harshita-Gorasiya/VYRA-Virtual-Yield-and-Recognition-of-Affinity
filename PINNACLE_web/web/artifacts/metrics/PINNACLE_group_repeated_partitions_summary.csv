@@ -1,0 +1,5 @@
+Model,Pearson_R_mean,Pearson_R_std,RMSE_mean,RMSE_std,MAE_mean,MAE_std
+Ligand + AAC RF,0.545,0.0211,1.5884,0.1554,1.2678,0.1195
+Ligand-only RF,0.5637,0.0415,1.5379,0.1122,1.2225,0.0922
+Train-mean reference,,,1.8531,0.1568,1.4989,0.1292
+Training-permuted AAC RF,0.5569,0.0381,1.5572,0.1215,1.2399,0.0996

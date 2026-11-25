@@ -1,0 +1,24 @@
+{
+  "n_ligand_atoms": {
+    "min": 5.0,
+    "p01": 8.0,
+    "median": 29.0,
+    "p99": 46.0,
+    "max": 85.0
+  },
+  "n_pocket_atoms": {
+    "min": 52.0,
+    "p01": 183.97,
+    "median": 385.0,
+    "p99": 564.0199999999995,
+    "max": 635.0
+  },
+  "n_pocket_residues": {
+    "min": 8.0,
+    "p01": 23.0,
+    "median": 49.0,
+    "p99": 69.0,
+    "max": 78.0
+  },
+  "note": "Computed from PINNACLE_structure_processing_log.csv (the 2,500 graphs used for the GNN)."
+}

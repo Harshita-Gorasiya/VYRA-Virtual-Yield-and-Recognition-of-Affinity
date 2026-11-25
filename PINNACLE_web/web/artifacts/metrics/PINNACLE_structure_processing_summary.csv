@@ -1,0 +1,8 @@
+Step,Count
+Cohort complexes (after filters),13525
+...with structure files found,13525
+...selected for the 3D cohort (whole protein groups),2500
+...graph built successfully,2500
+...failed,0
+...ligand read only after sanitisation fallback (unsanitised),0
+...ligand heavy-atom count differs from CSV SMILES,0

@@ -1,0 +1,14 @@
+{
+  "n_train": 7384,
+  "train_target_mean": 6.2071709632873535,
+  "train_target_sd": 1.9895485639572144,
+  "seed": 42,
+  "rf_params": {
+    "n_estimators": "250",
+    "max_features": "sqrt",
+    "min_samples_leaf": "2"
+  },
+  "sklearn": "1.6.1",
+  "fingerprint": "Morgan radius 2, 2048 bits, no chirality",
+  "protein_features": "20 amino-acid fractions"
+}

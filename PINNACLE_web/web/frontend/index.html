@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>PINNACLE · Protein–ligand binding-affinity platform</title>
+  <meta name="description" content="PINNACLE: an academic research platform exploring protein–ligand binding affinity with machine learning and graph neural networks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 40'%3E%3Cpath d='M8 0h4a20 20 0 0 1 0 40H8z' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="PINNACLE home"><i class="brand-mark"></i><span><b>PINN</b>ACLE</span></a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-controls="nav" type="button">☰</button>
+    <nav id="nav" aria-label="Main">
+      <a data-nav="" href="#/">Home</a>
+      <a data-nav="predict" href="#/predict">Predict</a>
+      <a data-nav="results" href="#/results">Results</a>
+      <a data-nav="performance" href="#/performance">Performance</a>
+      <a data-nav="methodology" href="#/methodology">Methodology</a>
+      <a data-nav="about" href="#/about">About</a>
+    </nav>
+  </header>
+  <main id="app" tabindex="-1"><p class="muted">Loading…</p></main>
+  <footer class="footer">
+    <div>PINNACLE · ATLAS SkillTech University, Mumbai · Harshita Gorasiya, Janisha Sonigara, Manushree Padature</div>
+    <div class="small muted">Research prototype. Predictions are not experimental evidence and must not be used for real drug-discovery decisions. <span id="server-status" class="status">connecting…</span></div>
+  </footer>
+  <noscript><div class="notice">This site needs JavaScript.</div></noscript>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script src="js/charts.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/fx.js"></script>
+  <script type="module" src="js/glasshero.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: vyra
+    runtime: docker
+    plan: free
+    rootDir: PINNACLE_web/web
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true

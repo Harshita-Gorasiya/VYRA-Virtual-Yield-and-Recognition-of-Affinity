@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+# PDBbind files and the original CSV must not be committed (registration / academic-use terms)
+pdbbind/
+PDBbind*/
+*.tar.gz
+PDBBind_real_metadata_dataset*.csv
+# trained Random Forest files are large: keep them out of GitHub, create them with scripts/make_models notebook and add them to the deployment only
+artifacts/trained_models/*.joblib
+artifacts/trained_models/*.npz
+# local-only folders
+brag-output/
+frontend_backup_*/

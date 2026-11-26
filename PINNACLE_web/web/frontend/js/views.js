@@ -79,14 +79,14 @@
     var nAvail = models.filter(function (m) { return m.available; }).length;
     return '<section class="glass-hero" id="glass-hero">' +
       '<div class="gh-fallback" aria-hidden="true"><span>Predict</span><span>Binding</span><span>Affinity</span></div>' +
-      '<div class="gh-ui"><h1 class="sr-only">PINNACLE — predict protein–ligand binding affinity</h1>' +
+      '<div class="gh-ui"><h1 class="sr-only">VYRA — predict protein–ligand binding affinity</h1>' +
       '<div class="gh-arrows"><button class="gh-arrow" id="gh-prev" type="button" aria-label="Rotate molecule left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>' +
       '<button class="gh-arrow" id="gh-next" type="button" aria-label="Rotate molecule right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>' +
       '<p class="gh-tagline">Measuring the<br>strength of <strong>binding.</strong></p>' +
       '<div class="gh-cta-row"><a class="gh-cta" href="#/predict">Start Prediction</a><span class="gh-line"></span><span class="gh-count" aria-hidden="true" title="Models available">' + (nAvail < 10 ? "0" : "") + nAvail + '</span></div>' +
       '<div class="gh-loader" id="gh-loader">Loading</div></div></section>' +
       '<section class="intro"><div class="label">Protein–ligand interaction and affinity prediction platform</div>' +
-      '<p class="lead">PINNACLE is an AI-powered research platform exploring protein–ligand binding affinity through molecular representations, machine learning, and structural bioinformatics.</p>' +
+      '<p class="lead"><strong>VYRA</strong> (Virtual Yield and Recognition of Affinity) is an AI-powered research platform exploring protein–ligand binding affinity through molecular representations, machine learning, and structural bioinformatics, built in the PINNACLE research project.</p>' +
       '<div class="cta"><a class="btn btn-primary" href="#/predict">Start Prediction</a><a class="btn btn-ghost" href="#/methodology">Explore Methodology</a></div>' +
       '<div class="chips" aria-live="polite">' + chips + '</div></section>' +
       section("Context", "Why binding affinity matters",
@@ -281,7 +281,7 @@
   /* ---------------------------------------------------------------- about */
   function viewAbout() {
     return '<h1 class="page-title">About the research</h1>' +
-      section("Motivation", "Why this project", '<p class="prose">Computational affinity prediction can reduce experimental cost, but a high benchmark correlation does not show that a model learned protein–ligand binding: it may reflect ligand chemistry, protein identity, or train/test similarity. PINNACLE therefore compares models with controls under a documented, leakage-audited split.</p>') +
+      section("Motivation", "Why this project", '<p class="prose">Computational affinity prediction can reduce experimental cost, but a high benchmark correlation does not show that a model learned protein–ligand binding: it may reflect ligand chemistry, protein identity, or train/test similarity. VYRA therefore compares models with controls under a documented, leakage-audited split.</p>') +
       section("Research question", "Does protein information improve binding-affinity prediction beyond a ligand-only model?", '<p class="prose">We test this with a ligand-only baseline, a protein-composition model, a protein-feature permutation control, and a structure-aware graph neural network on 8 Å binding pockets.</p>') +
       section("Contribution", "What the project contributes", '<ul class="prose"><li>A reproducible, stage-checked pipeline with documented filtering and a data card.</li><li>Direct audits of ligand and protein similarity between training and test.</li><li>Multi-seed evaluation with protein-group bootstrap and paired comparisons.</li><li>An honest negative/ambiguous result reported as such.</li></ul>') +
       section("Limitations", "Current limitations", '<ul class="prose"><li>Mixed target (Kd, Ki, IC50-derived) and a reduced 3D cohort (2,500 complexes).</li><li>Small ready-made GNN; GNN training is not exactly reproducible across runs.</li><li>No experimental validation; not for drug-discovery decisions.</li></ul>') +

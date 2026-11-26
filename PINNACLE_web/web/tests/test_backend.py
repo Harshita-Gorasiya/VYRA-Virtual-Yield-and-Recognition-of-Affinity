@@ -185,7 +185,7 @@ class BackendTests(unittest.TestCase):
 
     def test_static_frontend(self):
         if (ROOT / "frontend" / "index.html").exists():
-            r = self.c.get("/"); self.assertEqual(r.status_code, 200); self.assertIn(b"PINNACLE", r.data)
+            r = self.c.get("/"); self.assertEqual(r.status_code, 200); self.assertIn(b"VYRA", r.data)
             self.assertEqual(self.c.get("/artifacts/plots/gnn10_seed_spread.png").status_code, 200)
             self.assertEqual(self.c.get("/artifacts/plots/../models.json").status_code, 404)
 

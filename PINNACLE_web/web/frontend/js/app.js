@@ -16,7 +16,7 @@
     else if (body) { opts.headers["Content-Type"] = "application/json"; opts.body = JSON.stringify(body); }
     return fetch(url, opts).then(function (res) {
       return res.json().catch(function () { return null; }).then(function (data) { if (!res.ok) throw apiError(res, data); return data; });
-    }, function () { throw new Error("Cannot reach the PINNACLE server. Is it running?"); });
+    }, function () { throw new Error("Cannot reach the VYRA server. Is it running?"); });
   }
   function loadModels() { return api("GET", "/api/models").then(function (d) { S.models = d.models; S.target = d.target; return d; }); }
   function loadMetrics() { return S.metrics ? Promise.resolve(S.metrics) : api("GET", "/api/metrics").then(function (d) { S.metrics = d; return d; }); }
@@ -161,7 +161,7 @@
     (r.warnings || []).forEach(function (w, i) { rows.push(["warning_" + (i + 1), w]); });
     rows.push(["disclaimer", "Research prototype; not experimental evidence."]);
     var blob = new Blob([rows.map(function (x) { return x.map(csvEscape).join(","); }).join("\n")], { type: "text/csv" });
-    var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "pinnacle_prediction_" + r.prediction_id + ".csv"; document.body.appendChild(a); a.click(); a.remove();
+    var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "vyra_prediction_" + r.prediction_id + ".csv"; document.body.appendChild(a); a.click(); a.remove();
   }
   function loadScript(src) {
     return new Promise(function (res, rej) { if (window.$3Dmol) return res(); var s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); });

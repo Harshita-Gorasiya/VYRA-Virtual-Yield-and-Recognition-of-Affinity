@@ -1,4 +1,6 @@
-# PINNACLE web platform
+# VYRA web platform
+
+**VYRA** (Virtual Yield and Recognition of Affinity) is the website of the PINNACLE project (Protein Interaction Network for Novel Affinity Computation and Ligand Evaluation).
 
 A research website for the PINNACLE project (protein–ligand binding-affinity prediction, ATLAS SkillTech University).
 Flask backend (REST API + serves the site) and a dependency-free front end (HTML/CSS/JavaScript, no build step).

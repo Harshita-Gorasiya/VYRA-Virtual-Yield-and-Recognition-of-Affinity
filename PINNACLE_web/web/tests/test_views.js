@@ -24,7 +24,7 @@ const models = [{ id: "ligand_rf", name: "Ligand-only Random Forest", available:
 let n = 0; const ok = (name, fn) => { fn(); n++; console.log("ok -", name); };
 
 ok("landing renders with real numbers and model chips", () => {
-  const html = V.viewLanding({ models, metrics }); assert(html.includes("PINNACLE")); assert(html.includes("Start Prediction")); assert(html.includes("coming soon")); assert(/Full GNN test RMSE/.test(html));
+  const html = V.viewLanding({ models, metrics }); assert(html.includes("VYRA")); assert(html.includes("PINNACLE")); assert(html.includes("Start Prediction")); assert(html.includes("coming soon")); assert(/Full GNN test RMSE/.test(html));
   const gnn = S.structure_10seed.find((r) => r.Model === "Full GNN"); assert(html.includes(gnn.RMSE_mean.toFixed(2)));
 });
 ok("landing works without data", () => assert(V.viewLanding({}).includes("Result files not found")));

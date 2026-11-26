@@ -2,6 +2,8 @@
 
 **VYRA** (Virtual Yield and Recognition of Affinity) is the website of the PINNACLE project (Protein Interaction Network for Novel Affinity Computation and Ligand Evaluation).
 
+**Live:** https://vyra-v509.onrender.com
+
 A research website for the PINNACLE project (protein–ligand binding-affinity prediction, ATLAS SkillTech University).
 Flask backend (REST API + serves the site) and a dependency-free front end (HTML/CSS/JavaScript, no build step).
 
@@ -26,11 +28,11 @@ pip install -r requirements.txt
 4. Start: `python run_local.py` and open http://localhost:8000
 5. (Optional) run the tests: `python -m unittest tests.test_backend -v` and `node tests/test_views.js`
 
-## Deploy (Hugging Face Space, Docker)
-1. huggingface.co → New Space → SDK **Docker** (blank), CPU basic (free).
-2. Upload this folder's contents (not `tests/`): `backend`, `frontend`, `artifacts`, `docs`, `Dockerfile`, `requirements.txt`. Use `HF_SPACE_README.md` as the Space's `README.md` (it holds the required settings header).
-3. Make sure `artifacts/trained_models/` contains the 4 Random Forest files from step 3 above.
-4. Wait for the build (about 10 minutes for the first build); the site is then live at your Space URL.
+## Deploy (Render, Docker)
+The site is deployed on Render from `render.yaml` at the repository root (free plan, Docker, root directory `PINNACLE_web/web`, health check `/api/health`). Every push to `main` redeploys it automatically.
+* First deploy: https://render.com/deploy?repo=https://github.com/Harshita-Gorasiya/VYRA-Virtual-Yield-and-Recognition-of-Affinity, then sign in with GitHub and click **Apply**.
+* The free plan has 512 MB of memory. The Random Forest models fit easily; the structure GNN (PyTorch) brings peak use close to the limit.
+* The `Dockerfile` reads the `PORT` variable that Render sets. A Hugging Face Docker Space also works: use `HF_SPACE_README.md` as that Space's `README.md`.
 
 ## API
 | Method | Path | Purpose |

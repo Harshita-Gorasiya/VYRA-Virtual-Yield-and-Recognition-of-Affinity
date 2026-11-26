@@ -3,6 +3,20 @@
 **Project 20 · ATLAS SkillTech University, Mumbai · B.Tech CS (AI & ML)**
 **Team:** Harshita Gorasiya, Janisha Sonigara, Manushree Padature
 
+## 🌐 Live website — VYRA
+
+**https://vyra-v509.onrender.com**
+
+**VYRA** (Virtual Yield and Recognition of Affinity) is the public website of this project. It lets anyone try the trained models in the browser:
+
+* **Predict** binding affinity (−log10 K) from a ligand SMILES (ligand-only RF), SMILES + protein sequence (ligand + AAC RF), or a protein `.pdb` + ligand pose (structure-aware GNN).
+* **Performance**: every table and plot is read from the real result files; nothing is simulated.
+* **Methodology, data card and limitations** pages.
+
+Source: [`PINNACLE_web/web/`](PINNACLE_web/web/) (Flask backend + plain HTML/CSS/JS front end). It is deployed on Render's free plan from `render.yaml`, and every push to `main` redeploys it. After 15 minutes without visitors the site sleeps, so the first visit can take about a minute to load.
+
+> Research prototype. Predictions are not experimental evidence and must not be used for real drug-discovery decisions.
+
 ## Question
 Does protein information improve protein–ligand binding-affinity prediction, or can a ligand-only model do as well?
 A high correlation alone does not show that a model learned binding; it may have learned ligand chemistry, protein identity, or train/test similarity. This project therefore compares models **with controls** under a documented split.
@@ -16,6 +30,8 @@ PINNACLE/
 ├── notebooks/
 │   ├── PINNACLE_FINAL_with_3D.ipynb   main notebook (25 stages: metadata study + 3D study)
 │   └── PINNACLE_GNN_10seed.ipynb      10-seed GNN robustness run (final GNN estimate)
+├── render.yaml                 Render deployment config for the VYRA website
+├── PINNACLE_web/web/           VYRA website (Flask + HTML/JS), deployed at vyra-v509.onrender.com
 ├── app/
 │   ├── app.py                  Streamlit web app
 │   ├── pinnacle_core.py        graph construction + models (code copied from the notebook)
@@ -31,7 +47,7 @@ PINNACLE/
 ```
 Add your **executed** notebooks (downloaded from Colab with outputs) next to the unexecuted copies in `notebooks/`.
 
-## Web app (live demo)
+## Streamlit app (local demo)
 ```bash
 pip install -r requirements-app.txt
 python scripts/export_ligand_rf.py --csv PDBBind_real_metadata_dataset.csv     # once (1-2 min); or use the sidebar button in the app
